@@ -23,15 +23,15 @@ ROOT = Path(__file__).resolve().parent
 def load_models():
 
     composition_model = joblib.load(
-        ROOT / "models/composition_model.pkl"
+        ROOT / "composition_model.pkl"
     )
 
     processing_model = joblib.load(
-        ROOT / "models/processing_model.pkl"
+        ROOT / "processing_model.pkl"
     )
 
     features = joblib.load(
-        ROOT / "models/features.pkl"
+        ROOT / "features.pkl"
     )
 
     return composition_model, processing_model, features
